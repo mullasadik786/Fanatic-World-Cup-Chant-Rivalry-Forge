@@ -1,0 +1,6 @@
+{
+  "name": "Fanatic: World Cup Chant & Rivalry Forge",
+  "description": "An immersive World Cup fan companion to forge authentic stadium chants, sporty banter roasts, and customizable banners powered by Google AI (Gemini 3.5 & TTS).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
